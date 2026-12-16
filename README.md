@@ -1,3 +1,9 @@
+# Archived
+
+I got tired of hermes, too big, too much changes, the thing that worked yesterday, does not work today...
+
+Switched to https://github.com/aminvakil/higgs .
+
 # docker-hermes-agent
 
 Automated daily Docker builds of [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent), pushed to Quay.
